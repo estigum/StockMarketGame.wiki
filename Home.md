@@ -8,5 +8,5 @@ This game is to teach you about markets.  It will be more than just a game of tr
 * SMGSimulator - I wanted to be able to test the exchange.  I wrote a simulator that round robins a set of crypto currencies and sends them to the SMGExchange on a timer.  This writes the orders created and the fills it receives to the database.
 ## Technology
 * Kafka - I use Kafka for the message bus.  I don't want a monolithic process.  Instead I want a bunch of small processes communicating with one another.  This helps isolate functionality.  Kafka main two functions is to publish on a topic and to subscribe on a topic.
-* MySQL - I store all the data in a MySQL database.  This currently includes top of book, orders, and fill data.  As I add more functionality I will store it in the MySQL database.  I also use this to handle recovery.  I chose this database because it is easy to use, resiliant, and performant.
-
+* MySQL - I store all the data in a MySQL database.  This currently includes top of book, orders, and fill data.  As I add more functionality I will store it in the MySQL database.  I also use this to handle recovery.  I chose this database because it is easy to use, resilient, and performant.
+* GitHub - I am storing all my source code in git. I am also using GitHub to manage the project and to do all my documentation.  It is simply the best tool not only for code management but also for managing the project.
