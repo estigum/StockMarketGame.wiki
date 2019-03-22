@@ -1,0 +1,19 @@
+# Introduction
+This application uses Kafka for all the messaging.  We are going to create a bunch of topics that we both publish on and listen on.  The individual components are the ones that create topics by publishing on them and other subscribe to them.
+## Starting ZooKeeper
+* Bring up console window 
+* Type zkserver
+## Starting Kafka
+* Bring up console window
+* cd main kafka directory.  One below bin.
+* Type .\bin\windows\kafka-server-start.bat .\config\server.properties  - This will start up the server
+## Deleting Topics
+There will be reasons to cleanup the data.  Some sites will tell you to run a kafka command to delete topics. Don't do this.  Do it through a ZooKeeper utility.  Follow the following steps.
+* Bring up console window
+* cd ZooKeeper bin directory
+* Type the following commmand.   .\zkCli.cmd
+* Type the following to see all current topics. ls /brokers/topics  - This will display a list of topics.
+* Type the following for each topic. rmr /brokers/topics/<TOPIC>.  Replace <TOPIC> with the actual name of topic.  Feel free to run the ls /brokers/topics to see it gone.
+* Once done type quit
+* Now we need to delete the kafka data files. go to main Kafka directory.  Look for a directory with kafka and ends with -logs.  Delete that.
+* Then go under the logs directory and just delete all the files.
