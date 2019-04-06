@@ -16,6 +16,6 @@ This application stores all its information in a MySQL database.  So you need to
 * sudo apt-get autoclean
 * rm -rf /etc/mysql
 * sudo find / -iname 'mysql*' -exec rm -rf {} \;
-
+* link to uninstall - https://help.cloud66.com/node/how-to-guides/databases/shells/uninstall-mysql.html
 
  
