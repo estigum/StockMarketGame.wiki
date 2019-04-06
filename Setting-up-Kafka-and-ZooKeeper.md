@@ -1,8 +1,12 @@
 # Introduction
 This application uses Kafka for all the messaging.  We are going to create a bunch of topics that we both publish on and listen on.  The individual components are the ones that create topics by publishing on them and other subscribe to them.
 ## Starting ZooKeeper
-* Bring up console window 
-* Type zkserver
+* Winodws
+* * Bring up console window 
+* * Type zkserver
+* Linux
+* * Bring up console window
+* * Type bash /opt/zookeeper-3.4.14/bin/zkServer.sh start-foreground  
 ## Starting Kafka
 * Windows
 * * Bring up console window
