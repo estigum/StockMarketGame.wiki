@@ -29,3 +29,4 @@ There will be reasons to cleanup the data.  Some sites will tell you to run a ka
 ## Useful links
 * Kafka information for Python - https://pypi.org/project/kafka-python/
 * Setting up Kafka on Linux - https://hevodata.com/blog/how-to-install-kafka-on-ubuntu/
+* Setting up Zookeeper on Linux - https://linuxconfig.org/how-to-install-and-configure-zookeeper-in-ubuntu-18-04
