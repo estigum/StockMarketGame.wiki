@@ -4,9 +4,14 @@ This application uses Kafka for all the messaging.  We are going to create a bun
 * Bring up console window 
 * Type zkserver
 ## Starting Kafka
-* Bring up console window
-* cd main kafka directory.  One below bin.
-* Type .\bin\windows\kafka-server-start.bat .\config\server.properties  - This will start up the server
+* Windows
+**  Bring up console window
+**  cd main kafka directory.  One below bin.
+**  Type .\bin\windows\kafka-server-start.bat .\config\server.properties  - This will start up the server
+*Linux
+* * Bring up console window
+* * cd /opt/kafka
+* * Type ./bin/kafka-server-start.sh ./config/server.properties   - This will start up the server.
 ## Deleting Topics
 There will be reasons to cleanup the data.  Some sites will tell you to run a kafka command to delete topics. Don't do this.  Do it through a ZooKeeper utility.  Follow the following steps.
 * Bring up console window
