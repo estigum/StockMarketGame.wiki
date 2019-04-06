@@ -26,3 +26,5 @@ There will be reasons to cleanup the data.  Some sites will tell you to run a ka
 * Once done type quit
 * Now we need to delete the kafka data files. go to main Kafka directory.  Look for a directory with kafka and ends with -logs.  Delete that.
 * Then go under the logs directory and just delete all the files.
+## Useful links
+* Kafka information - https://pypi.org/project/kafka-python/
