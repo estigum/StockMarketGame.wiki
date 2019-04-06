@@ -7,6 +7,7 @@ I am using version 3.6 of python.  I was longtime user of 2.7, but decided that 
 * logging
 * json
 * mysql-connector
+* mysql-connector-python
 ## Installing Libaries
 * On Linux
 * * pip3 install library_name
