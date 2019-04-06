@@ -1,0 +1,13 @@
+# Introduction
+I am using version 3.6 of python.  I was longtime user of 2.7, but decided that it was time to move on to the latest version of python and get of the changes that were not backward compatible.  There are a set of libraries that we need to be able to run this application.  Currently I am running this on both windows and on Linux.  Below are the libraries that are included
+* websocket
+* websocket-client
+* kafka-python
+* configparser
+* logging
+* json
+## Installing Libaries
+* On Linux
+* * pip3 install <library>
+
+
