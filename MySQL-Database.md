@@ -10,6 +10,7 @@ This application stores all its information in a MySQL database.  So you need to
 * * Will ask you if you want a password plugin.  I just hit return for no
 * * Answer all other questions y or Y
 * sudo mysql - This will connect to mysql
+* Link to how to install https://linuxize.com/post/how-to-install-mysql-on-ubuntu-18-04/
 ### Uninstall
 * sudo apt-get remove --purge mysql-server mysql-client mysql-common -y
 * sudo apt-get autoremove -y
