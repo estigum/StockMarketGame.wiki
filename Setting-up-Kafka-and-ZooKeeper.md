@@ -27,4 +27,5 @@ There will be reasons to cleanup the data.  Some sites will tell you to run a ka
 * Now we need to delete the kafka data files. go to main Kafka directory.  Look for a directory with kafka and ends with -logs.  Delete that.
 * Then go under the logs directory and just delete all the files.
 ## Useful links
-* Kafka information - https://pypi.org/project/kafka-python/
+* Kafka information for Python - https://pypi.org/project/kafka-python/
+* Setting up Kafka on Linux - https://hevodata.com/blog/how-to-install-kafka-on-ubuntu/
