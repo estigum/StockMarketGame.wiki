@@ -18,5 +18,12 @@ This application stores all its information in a MySQL database.  So you need to
 * rm -rf /etc/mysql
 * sudo find / -iname 'mysql*' -exec rm -rf {} \;
 * link to uninstall - https://help.cloud66.com/node/how-to-guides/databases/shells/uninstall-mysql.html
+## Useful Commands
+* Connect to server mysql -u root -p 
+* Show all databases - show databases;
+* Change to a database - use stockmarketgame;
+* See tables in database - show tables;
+
+  
 
  
