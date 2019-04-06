@@ -24,6 +24,8 @@ This application stores all its information in a MySQL database.  So you need to
 * Change to a database - use stockmarketgame;
 * See tables in database - show tables;
 * Create new Database - create database stockmarketgame;
-  
+* Add User - GRANT ALL PRIVILEGES ON *.* TO 'gdaxuser'@'localhost' IDENTIFIED BY 'test123';
+* * gdaxuser - Is the user.  Just replace it to what you want it to be.
+* * test123 - Is the password.  Make sure to give it a good password  
 
  
