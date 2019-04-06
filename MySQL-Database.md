@@ -23,7 +23,7 @@ This application stores all its information in a MySQL database.  So you need to
 * Show all databases - show databases;
 * Change to a database - use stockmarketgame;
 * See tables in database - show tables;
-
+* Create new Database - create database stockmarketgame;
   
 
  
