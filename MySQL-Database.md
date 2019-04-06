@@ -1,0 +1,21 @@
+# Overview
+This application stores all its information in a MySQL database.  So you need to set it up.  Below are steps to  setup server and also if for some reason you need to delete MySQL.
+## Linux
+### Install
+* sudo apt install mysql-server-core-5.7
+* sudo apt install mysql-client-core-5.7
+* sudo apt install mysql-server
+* sudo systemctl status mysql - Checks to see if server is running
+* sudo mysql_secure_installation
+* * Will ask you if you want a password plugin.  I just hit return for no
+* * Answer all other questions y or Y
+* sudo mysql - This will connect to mysql
+### Uninstall
+* sudo apt-get remove --purge mysql-server mysql-client mysql-common -y
+* sudo apt-get autoremove -y
+* sudo apt-get autoclean
+* rm -rf /etc/mysql
+* sudo find / -iname 'mysql*' -exec rm -rf {} \;
+
+
+ 
