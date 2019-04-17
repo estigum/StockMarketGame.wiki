@@ -28,4 +28,6 @@ This application stores all its information in a MySQL database.  So you need to
 * * gdaxuser - Is the user.  Just replace it to what you want it to be.
 * * test123 - Is the password.  Make sure to give it a good password  
 
- 
+## MySql Workbench
+* Linux
+* * Command to start application - /usr/bin/mysql-workbench  
