@@ -31,3 +31,4 @@ This application stores all its information in a MySQL database.  So you need to
 ## MySql Workbench
 * Linux
 * * Command to start application - /usr/bin/mysql-workbench  
+* Connect to database - use stockmarketgame;
