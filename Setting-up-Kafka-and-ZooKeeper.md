@@ -15,7 +15,7 @@ This application uses Kafka for all the messaging.  We are going to create a bun
 * Linux
 * * Bring up console window
 * * cd /opt/kafka
-* * Type ./bin/kafka-server-start.sh ./config/server.properties   - This will start up the server.
+* * sudo /opt/kafka/bin/kafka-server-start.sh /opt/kafka/config/server.properties   - This will start up the server.
 ## Deleting Topics
 There will be reasons to cleanup the data.  Some sites will tell you to run a kafka command to delete topics. Don't do this.  Do it through a ZooKeeper utility.  Follow the following steps.
 * Bring up console window
