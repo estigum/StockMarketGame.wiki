@@ -6,7 +6,7 @@ This application uses Kafka for all the messaging.  We are going to create a bun
 * * Type zkserver
 * Linux
 * * Bring up console window
-* * Type bash /opt/zookeeper-3.4.14/bin/zkServer.sh start-foreground  
+* * Type bash /opt/zookeeper-3.4.14/bin/zkServer.sh start-foreground  - make sure su hadoop first.
 ## Starting Kafka
 * Windows
 * * Bring up console window
