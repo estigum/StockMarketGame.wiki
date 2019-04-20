@@ -13,3 +13,7 @@ I am using version 3.6 of python.  I was longtime user of 2.7, but decided that 
 * On Linux
 * * pip3 install library_name
 * * * Example: pip3 install websocket-client
+* On Windows
+* * cd C:\Users\<username>\AppData\Local\Programs\Python\Python37
+* * python -m pip install library_name
+* * * python -m pip install confluent-kafka 
