@@ -3,6 +3,7 @@ I am using version 3.6 of python.  I was longtime user of 2.7, but decided that 
 * websocket
 * websocket-client
 * kafka-python
+* confluent-kafka
 * configparser
 * logging
 * json
