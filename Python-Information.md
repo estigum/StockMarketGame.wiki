@@ -17,4 +17,4 @@ I am using version 3.6 of python.  I was longtime user of 2.7, but decided that 
 * * cd C:\Users\<username>\AppData\Local\Programs\Python\Python37
 * * python -m pip install library_name
 * * * python -m pip install confluent-kafka 
-* Also you can go into Pycharm and add it.  Turned out in windows I needed to do this.
+* Also you can go into PyCharm and add it.  Turned out in windows I needed to do this.
