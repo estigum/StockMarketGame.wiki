@@ -26,6 +26,11 @@ There will be reasons to cleanup the data.  Some sites will tell you to run a ka
 * Once done type quit
 * Now we need to delete the kafka data files. go to main Kafka directory.  Look for a directory with kafka and ends with -logs.  Delete that.
 * Then go under the logs directory and just delete all the files.
+## Setting retention with Kafka
+* You don't want to keep records forever.  You can set how long to retain them.  This is also important for recovery.  You don't want to run the app for a year to get all messages.
+* Command: ./kafka-configs.sh --zookeeper localhost:2181 --entity-type topics --alter --entity-name GDAXFeed --add-config retention.ms=60000
+* * This will alter topic GDAXFeed.  If aother topic just replace that.  This will keep data for 60 seconds.
+
 ## Useful links
 * Kafka information for Python - https://pypi.org/project/kafka-python/
 * Setting up Kafka on Linux - https://hevodata.com/blog/how-to-install-kafka-on-ubuntu/
