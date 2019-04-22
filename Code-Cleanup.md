@@ -5,3 +5,4 @@ Want to be able to cleanup the code.  One of the things I don't like is that all
 * Objects - These are objects such as order or user.
 * Helpers - This are helper classes
 * Managers - Things such as OrderManager. They manage something.
+* UnitTests - This will contain sub directory for Objects, Helpers, and Managers.  We will have unit tests in each of those directories.
