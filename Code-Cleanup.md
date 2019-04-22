@@ -9,3 +9,5 @@ Want to be able to cleanup the code.  One of the things I don't like is that all
 ## File naming
 * Applications - Get rid of any that say manager.  Example: SGBankManager should just be SGBank
 * Go through all the objects, helpers, and managers to make sure they have the correct names.
+## Object Conversion from Class to Namedtuple
+* We should convert any object class that does not change to a class that derives from a Namedtuple.  This make sense because will not change the data.
