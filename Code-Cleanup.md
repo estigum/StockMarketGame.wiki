@@ -6,3 +6,6 @@ Want to be able to cleanup the code.  One of the things I don't like is that all
 * Helpers - This are helper classes
 * Managers - Things such as OrderManager. They manage something.
 * UnitTests - This will contain sub directory for Objects, Helpers, and Managers.  We will have unit tests in each of those directories.
+## File naming
+* Applications - Get rid of any that say manager.  Example: SGBankManager should just be SGBank
+* Go through all the objects, helpers, and managers to make sure they have the correct names.
