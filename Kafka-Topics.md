@@ -11,3 +11,8 @@ Topics
 * * * SMGBankManager - This generates if someone wants to buy
 * * Consumers
 * * * SMGExchange - In subscribes and fills these orders.
+* SimulatorFill - This is  a fill that an exchange will send back
+* * Producer
+* * * SMGExchange - This will publish these for orders coming from the simulator
+* * Consumer
+* * * SMGOrderSimulator - This updates the Order that got sent once the exchange fills it.
