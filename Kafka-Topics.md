@@ -26,3 +26,8 @@ Topics
 * * * SMGTestConsole - This is a testing application that can send orders
 * * Consumer
 * * * SMGBankManager  - This get the order and then sends them on to the exchange.
+* SMGFill - This is the fill that will go back to the GUI
+* * Producer
+* * * SMGBankManager - this will create the fill when it gets one back from the Exchange
+* * Consumer
+* * * * SMGTestConsole - This is just for testing for now.
