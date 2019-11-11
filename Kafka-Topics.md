@@ -39,3 +39,12 @@ Topics
 * UserAddFailed - Issue with adding user
 * * Producer
 * * * SMGUserManager - It send this if can't be added.
+* NewPortfolio - Created a new portfolio for a given user
+* * Producer
+* * * SMGUserManager - Creates this once it adds a new user.
+* NewPosition - This is a position in a given product
+* * Producer
+* * SMGUserManager - Creates one when a new user is setup.
+* SMGPosition - We create one of these or update it if position changes
+* * Producer
+* * * SMGBankManager
