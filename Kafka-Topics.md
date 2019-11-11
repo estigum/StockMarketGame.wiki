@@ -31,3 +31,11 @@ Topics
 * * * SMGBankManager - this will create the fill when it gets one back from the Exchange
 * * Consumer
 * * * SMGTestConsole - This is just for testing for now.
+* SMGNewUser - This is a new user that is added to the system.
+* * Producer
+* * * SMGTestConsole - For now we just have a test console that is creating the orders.
+* * Conumer
+* * * SMGUserManager - This is responsible for validating users and creating new users that have been requested.
+* UserAddFailed - Issue with adding user
+* * Producer
+* * * SMGUserManager - It send this if can't be added.
