@@ -16,8 +16,13 @@ Topics
 * * * SMGExchange - This will publish these for orders coming from the simulator
 * * Consumer
 * * * SMGOrderSimulator - This updates the Order that got sent once the exchange fills it.
-* BankManagerFill
+* BankManagerFill  - This is a fill that comes back to Bank Manager
 * * Producer
 * * * SMGExchange - It will create the fill
 * * Consumer
-* * * BankManager - These are the fills it gets back from the Exchange
+* * * SMGBankManager - These are the fills it gets back from the Exchange
+* SMGNewOrder - This is an order will come from the GUI
+* * Producer
+* * * SMGTestConsole - This is a testing application that can send orders
+* * Consumer
+* * * SMGBankManager  - This get the order and then sends them on to the exchange.
