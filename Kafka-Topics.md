@@ -30,4 +30,4 @@ Topics
 * * Producer
 * * * SMGBankManager - this will create the fill when it gets one back from the Exchange
 * * Consumer
-* * * * SMGTestConsole - This is just for testing for now.
+* * * SMGTestConsole - This is just for testing for now.
