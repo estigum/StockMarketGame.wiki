@@ -47,4 +47,4 @@ Topics
 * * SMGUserManager - Creates one when a new user is setup.
 * SMGPosition - We create one of these or update it if position changes
 * * Producer
-* * * SMGBankManager
+* * * SMGBankManager - For crypto you are buying and selling two positions.
