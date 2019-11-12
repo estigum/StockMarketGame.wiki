@@ -14,3 +14,6 @@ Want to be able to cleanup the code.  One of the things I don't like is that all
 ## Other Improvements
 * Each manager that has an OrderManager needs to load all fills and orders up.
 * cleanup configuration.  Have already started this work.
+* Need to improve test console so that I can really test application
+* All the logic classes need to have unit tests.  Have not started working on this.
+* Managers should really have minimal code.  Want to move this code into classes that have the functionality and that we can really test.
