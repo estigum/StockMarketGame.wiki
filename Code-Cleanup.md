@@ -11,6 +11,6 @@ Want to be able to cleanup the code.  One of the things I don't like is that all
 * Go through all the objects, helpers, and managers to make sure they have the correct names.
 ## Object Conversion from Class to Namedtuple
 * We should convert any object class that does not change to a class that derives from a Namedtuple.  This make sense because will not change the data.
-#Other Improvements
+## Other Improvements
 * Each manager that has an OrderManager needs to load all fills and orders up.
 * cleanup configuration.  Have already started this work.
